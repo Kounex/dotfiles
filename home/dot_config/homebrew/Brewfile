@@ -92,6 +92,8 @@ brew "python@3.12"
 brew "qemu"
 # QR Code generation
 brew "qrencode"
+# Backups: the MacBook can restore June's off-site backup without June (it-env/services/nas-backup)
+brew "restic"
 # Add a public key to a remote machine's authorized_keys file
 brew "ssh-copy-id"
 # Change macOS audio source from the command-line
