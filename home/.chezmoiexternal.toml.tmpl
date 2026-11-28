@@ -48,6 +48,13 @@ url = "https://github.com/sharkdp/fd/releases/download/v{{ $t.fd }}/fd-v{{ $t.fd
 path = "fd-v{{ $t.fd }}-{{ $triple }}/fd"
 executable = true
 
+# Backups (it-env/services/nas-backup). Upstream ships a bzip2'd binary, no archive.
+[".local/bin/restic"]
+type = "file"
+url = "https://github.com/restic/restic/releases/download/v{{ $t.restic }}/restic_{{ $t.restic }}_linux_amd64.bz2"
+decompress = "bzip2"
+executable = true
+
 # chezmoi updates itself: the running binary is replaced by an atomic rename.
 [".local/bin/chezmoi"]
 type = "archive-file"

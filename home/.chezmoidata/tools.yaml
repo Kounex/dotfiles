@@ -18,6 +18,7 @@ tools:
   ripgrep: "15.2.0"
   fd: "10.5.0"
   chezmoi: "2.73.3"
+  restic: "0.19.1"
 # Exact upstream git tags (their v-prefix habits differ), Mac only.
 zsh_plugins:
   zsh-users/zsh-autosuggestions: "v0.7.1"
