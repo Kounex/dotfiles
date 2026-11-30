@@ -16,7 +16,7 @@ tools:
   bat: "0.26.1"
   eza: "0.23.5"
   ripgrep: "15.2.0"
-  fd: "10.5.0"
+  fd: "10.5.2"
   chezmoi: "2.73.3"
   restic: "0.19.1"
 # Exact upstream git tags (their v-prefix habits differ), Mac only.
