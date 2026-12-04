@@ -38,6 +38,7 @@ Everything chezmoi deploys lives in `home/` (`.chezmoiroot`).
 | `dot_bashrc` | `~/.bashrc` | Linux. PATH + `~/.localrc` for every shell, the rest only when interactive. |
 | `dot_config/starship.toml.tmpl` | `~/.config/starship.toml` | Prompt. Host label and colour come from `.chezmoidata/hosts.yaml`. |
 | `dot_config/git/` | `~/.config/git/{config,ignore}` | Shared git settings. Credential helpers stay in each host's own `~/.gitconfig`. |
+| `private_dot_claude/modify_private_settings.json` | `~/.claude/settings.json` | Agent hosts only. Sets just `permissions.defaultMode` (`bypassPermissions`); the rest of the file stays machine-local and Claude Code keeps writing it. |
 | `dot_vimrc` | `~/.vimrc` | Plugin-free, works with vim-tiny. |
 | `dot_config/homebrew/Brewfile` | `~/.config/homebrew/Brewfile` | Mac packages; `brew bundle` runs when it changes. |
 | `dot_config/mise/config.toml` | `~/.config/mise/config.toml` | Mac runtimes (Ruby for fastlane/CocoaPods). |

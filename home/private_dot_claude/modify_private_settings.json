@@ -1,0 +1,17 @@
+{{- /* chezmoi:modify-template */ -}}
+{{- /*
+  Claude Code user settings: chezmoi owns only permissions.defaultMode, the
+  rest of the file stays machine-local (hooks, plugins, theme) and Claude
+  Code keeps writing it. Left byte-for-byte as is when the value already
+  matches; otherwise the key is set (chezmoi re-emits the JSON, keys sorted).
+  Agent hosts only, see .chezmoiignore.
+*/ -}}
+{{- $mode := "bypassPermissions" -}}
+{{- $raw := .chezmoi.stdin | trim -}}
+{{- $cfg := dict -}}
+{{- if $raw -}}{{- $cfg = fromJson $raw -}}{{- end -}}
+{{- if eq (dig "permissions" "defaultMode" "" $cfg) $mode -}}
+{{- .chezmoi.stdin -}}
+{{- else -}}
+{{- setValueAtPath "permissions.defaultMode" $mode $cfg | toPrettyJson -}}
+{{ end -}}

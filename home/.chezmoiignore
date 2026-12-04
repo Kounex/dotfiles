@@ -13,4 +13,5 @@
 {{ end }}
 {{ if not (get (get .hosts .chezmoi.hostname | default dict) "agent") }}
 .local/bin/dotfiles-sync
+.claude/settings.json
 {{ end }}
