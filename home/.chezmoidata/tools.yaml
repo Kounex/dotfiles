@@ -12,7 +12,7 @@
 tools:
   starship: "1.27.0"
   fzf: "0.75.0"
-  zoxide: "0.10.0"
+  zoxide: "0.11.0"
   bat: "0.27.0"
   eza: "0.23.5"
   ripgrep: "15.2.0"
